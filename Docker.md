@@ -71,3 +71,24 @@ docker-compose stop — остановить поднятые контейнер
 docker-compose start — запустить остановленные контейнеры  | [ссылка](https://docs.docker.com/reference/cli/docker/compose/start/)
 
 docker-compose down — остановить и удалить контейнеры и сеть   | [ссылка](https://docs.docker.com/reference/cli/docker/compose/down/)
+
+# Bind mount & Volume 
+docker volume ls — вывести список вольюмов | [ссылка](https://docs.docker.com/reference/cli/docker/volume/ls/)
+
+docker volume create <название> — создать вольюм | [ссылка](https://docs.docker.com/reference/cli/docker/volume/create/)
+
+docker volume rm <название> — удалить вольюм | [ссылка](https://docs.docker.com/reference/cli/docker/volume/rm/)
+
+docker volume prune — удалить вольюмы, которые не используются контейнерами | [ссылка](https://docs.docker.com/reference/cli/docker/volume/prune/)
+
+Bind mount | [ссылка](https://docs.docker.com/engine/storage/bind-mounts/)
+
+    docker run -v <полный_путь_на_хосте>:<полный_путь_в_контейнере> <образ>
+
+Volume | [ссылка](https://docs.docker.com/engine/storage/volumes/)
+
+    docker run -v <название_вольюма>:<полный_путь_в_контейнере> <образ>
+
+Readonly режим
+
+    docker run -v <полный_путь_на_хосте>:<полный_путь_в_контейнере>:ro <образ>
